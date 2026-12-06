@@ -11,6 +11,8 @@ jobs:
           unzip app.zip
           rm app.zip
         fi
+        mkdir -p app/src/main/assets
+        wget -O app/src/main/assets/hand_landmarker.task https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
     - uses: actions/setup-java@v4
       with:
         java-version: '17'
